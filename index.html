@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>АРХИВ МУТАНТОВ</title>
+    <style>
+        /* Стиль фона (черный) */
+        body { 
+            background-color: #121212; 
+            color: #ffd700; 
+            font-family: 'Courier New', monospace; 
+            text-align: center; 
+            padding-top: 50px; 
+        }
+
+        /* Стиль сетки для папок */
+        .archive-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        /* Сама папка */
+        .folder {
+            width: 150px;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .folder:hover { transform: scale(1.1); }
+
+        /* Иконка папки */
+        .folder-icon {
+            width: 120px;
+            height: 80px;
+            background: #e6b800; /* Желтый цвет папки */
+            border-radius: 0 10px 10px 10px;
+            position: relative;
+            margin: 0 auto 10px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* "Ярлычок" сверху папки */
+        .folder-icon::before {
+            content: "";
+            width: 45px;
+            height: 15px;
+            background: #e6b800;
+            position: absolute;
+            top: -15px;
+            left: 0;
+            border-radius: 5px 5px 0 0;
+        }
+
+        .folder-name {
+            font-size: 14px;
+            background: rgba(255, 215, 0, 0.1);
+            padding: 5px;
+            border: 1px solid #ffd700;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SECRET ARCHIVE: MULTIVERSE RIFT</h1>
+    <p>УРОВЕНЬ ДОСТУПА: АДМИНИСТРАТОР (ВЛАД ПИНДУС)</p>
+
+    <div class="archive-grid">
+        
+        <a href="mutant1.html"
